@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-3+-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Vite-7+-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </p>
-
+ 
 <p>
   <img src="https://img.shields.io/badge/status-actively%20maintained-brightgreen?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/PRs-welcome-blue?style=flat-square" alt="PRs Welcome" />
